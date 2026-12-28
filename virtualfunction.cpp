@@ -1,0 +1,1 @@
+//WAP using base class shape with pure virtual function area() and a virtual function display() drive3classes circle,rectangle,triangle from shape. each derived class should override are()  and display()
